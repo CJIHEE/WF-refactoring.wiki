@@ -1,6 +1,6 @@
 
 ## USER
-### 🙍employee 등록 :  `POST/employee`
+### 🙍employee 등록 : `POST/employee`
 
 ### _**request**_
 
@@ -45,7 +45,7 @@
 ***
 
 
-### 🙍employee 조회 :  `GET/employee/
+### 🙍employee 조회 :  `GET/employee/`
 
 ### response
 
@@ -73,7 +73,7 @@
 <br>
 
 ***
-### 🙍employee 수정 :  `PUT/employee/{:empNo}
+### 🙍employee 수정 :  `PUT/employee/{:empNo}`
 
 ### request
 
