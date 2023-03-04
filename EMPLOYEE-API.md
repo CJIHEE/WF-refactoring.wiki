@@ -1,5 +1,5 @@
 
-## USER
+## EMPLOYEE 
 ### 🙍employee 등록 : `POST/employee`
 
 ### _**request**_
@@ -11,7 +11,7 @@
 
     "emial" : "chlwlgml121@naver.com",   // 아이디
     "password" : "1234" ,                // 비밀번호
-    "dept_no" : "101",                   // 부서(팀)번호
+    "deptNo" : "101",                   // 부서(팀)번호
     "name" : "chlwlgml",                 // 이름
     "gender" : "MALE",                   // 성별
     "addr" : "seoul",                    // 주소
@@ -56,8 +56,8 @@
 	"message": "ok",
 	"result": {
 		    "emial" : "chlwlgml121@naver.com",    //아이디
-                    "dept_no" : "101",                    // 부서(팀)번호
-                    "dept_name" : "101",                  //부서(팀)명
+                    "deptNo" : "101",                    // 부서(팀)번호
+                    "deptName" : "101",                  //부서(팀)명
                     "name" : "chlwlgml",                  //이름
                     "position" : "사원"                   //직책
                      name" : "chlwlgml",                  // 이름  
@@ -83,7 +83,7 @@
     "addr" : "seoul",                    // 주소
     "position" : "사원"                  // 직책
     "phone" : "01098212345"              // 핸드폰 번호
-    "retirement date" : "2023-05-03      // 퇴직일
+    "retirementDate" : "2023-05-03      // 퇴직일
     "empStatus" : "1"                   // 재직 여부
 
 }
@@ -101,8 +101,8 @@
                     "addr" : "seoul",                    // 바뀐 주소
                     "position" : "사원"                  //  바뀐 직책
                     "phone" : "01098212345"              // 바뀐 핸드폰 번호
-                    "retirement date" : "2023-05-03      // 바뀐 퇴직일
-                    "emp_status" : "1"                   // 바뀐 재직 여부
+                    "retirementDate" : "2023-05-03      // 바뀐 퇴직일
+                    "empStatus" : "1"                   // 바뀐 재직 여부
 	           }
 }
 ```
