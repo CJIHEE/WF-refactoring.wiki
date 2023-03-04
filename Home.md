@@ -1,1 +1,1 @@
-# 📃 [API 명세서](https://github.com/CJIHEE/WF-refactoring/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+# 📃 [API 명세서](https://github.com/CJIHEE/WF-refactoring/wiki/%F0%9F%93%83-API-%EB%AA%85%EC%84%B8%EC%84%9C)
