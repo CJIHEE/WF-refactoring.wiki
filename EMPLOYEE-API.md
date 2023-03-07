@@ -1,6 +1,6 @@
 
 ## EMPLOYEE 
-### 🙍employee 등록 : `POST/employee`
+### 🙍employee 등록 : `POST/employees`
 
 ### _**request**_
 
@@ -13,12 +13,12 @@
     "password" : "1234" ,                // 비밀번호
     "deptNo" : "101",                    // 부서(팀)번호
     "name" : "chlwlgml",                 // 이름
-    "gender" : "MALE",                   // 성별 (enums : MALE,FEMALE
+    "gender" : "MALE",                   // 성별 (enums : MALE,FEMALE )
     "addr" : "seoul",                    // 주소
-    "position" : "EMPLOYEE"                  // 직책
+    "position" : "EMPLOYEE"              // 직책  ( enums : EMPLOYEE,CHIEF,DIRECTOR,PRESIDENT )
     "phone" : "01098212345"              // 핸드폰 번호
-    "hiredate" : "2022-03-04"            // 입사일
-    "emp_status" : "1"                   // 재직 여부
+    "hireDate" : "2022-03-04"            // 입사일
+    "empStatus" : "EMPLOYMENT"           // 재직 여부 (enums :   EMPLOYMENT,LEAVE,RETIREMENT  )
 
 
    }
@@ -39,7 +39,7 @@
 ***
 
 
-### 🙍employee 조회 :  `GET/employee/`
+### 🙍employee 전체 조회 :  `GET/employees`
 
 ### response
 
@@ -48,17 +48,31 @@
 {
 	"code": 200,
 	"message": "ok",
-	"result": {
-		    "emial" : "chlwlgml121@naver.com",    //아이디
+	"result":[
+ 	           {
+		    "email" : "chlwlgml121@naver.com",    //아이디
                     "deptNo" : "101",                     // 부서(팀)번호
                     "deptName" : "101",                   //부서(팀)명
                     "name" : "chlwlgml",                  //이름
-                    "position" : "사원"                   //직책
-                     name" : "chlwlgml",                  // 이름  
+                    "position" : "EMPLOYEE"              // 직책 
                     "addr" : "seoul",                     // 주소
-                    "position" : "사원"                   // 직책
                     "phone" : "01098212345"               // 핸드폰 번호
+                    "hireDate" : "2022-03-04"            // 입사일
+                    "empStatus" : "EMPLOYMENT"           // 재직 여부
+
+	           },
+	           {
+		    "email" : "ewjrkwe201@naver.com",    //아이디
+                    "deptNo" : "105",                     // 부서(팀)번호
+                    "deptName" : "110",                   //부서(팀)명
+                    "name" : "jin",                  //이름
+                    "position" : "EMPLOYEE"              // 직책 
+                    "addr" : "seoul",                     // 주소
+                    "phone" : "01032342341"               // 핸드폰 번호
+                    "hireDate" : "2020-07-18"            // 입사일
+                    "empStatus" : "EMPLOYMENT"           // 재직 여부
 	           }
+	         ]
 }
 
 ```
@@ -67,7 +81,39 @@
 <br>
 
 ***
-### 🙍employee 수정 :  `PUT/employee/{:empNo}`
+### 🙍employee 이름으로 조회 :  `GET/employees/{:empName}`   
+
+### response
+
+```sh
+
+{
+	"code": 200,
+	"message": "ok",
+	"result": [
+		    {
+		    "email" : "chlwlgml121@naver.com",    //아이디
+                    "deptNo" : "101",                     // 부서(팀)번호
+                    "deptName" : "101",                   //부서(팀)명
+                    "name" : "chlwlgml",                  //이름
+                    "position" : "EMPLOYEE"              // 직책 
+                    "addr" : "seoul",                     // 주소
+                    "phone" : "01098212345"               // 핸드폰 번호
+                    "hireDate" : "2022-03-04"            // 입사일
+                    "empStatus" : "EMPLOYMENT"           // 재직 여부
+	           }
+                   ]
+}
+
+//동명이인인 경우 리스트로
+
+```
+
+<br>
+<br>
+
+***
+### 🙍employee 수정 :  `PUT/employees/{:empNo}`
 
 ### request
 
@@ -75,10 +121,10 @@
 {
     "deptNo" : "101",                    // 부서(팀)번호
     "addr" : "seoul",                    // 주소
-    "position" : "사원"                  // 직책
+    "position" : "DIRECTOR"              // 직책
     "phone" : "01098212345"              // 핸드폰 번호
     "retirementDate" : "2023-05-03       // 퇴직일
-    "empStatus" : "1"                    // 재직 여부
+    "empStatus" : "LEAVE"                // 재직 여부
 
 }
 ```
@@ -88,16 +134,7 @@
 {
 	"code": 200,
 	"message": "ok",
-	"result": {
-		    "emial" : "chlwlgml121@naver.com",   //아이디
-                    "name" : "chlwlgml",                 // 이름
-                    "dept_no" : "101",                   // 바뀐 부서(팀)번호
-                    "addr" : "seoul",                    // 바뀐 주소
-                    "position" : "사원"                  //  바뀐 직책
-                    "phone" : "01098212345"              // 바뀐 핸드폰 번호
-                    "retirementDate" : "2023-05-03       // 바뀐 퇴직일
-                    "empStatus" : "1"                    // 바뀐 재직 여부
-	           }
+
 }
 ```
 
