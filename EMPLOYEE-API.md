@@ -142,6 +142,13 @@
 {
 	"code": 200,
 	"message": "ok",
+    	"result":  { "deptNo" : "101",                    // 부서(팀)번호
+                     "addr" : "seoul",                    // 주소
+                     "position" : "DIRECTOR"              // 직책
+                     "phone" : "01098212345"              // 핸드폰 번호
+                     "retirementDate" : "2023-05-03       // 퇴직일
+                     "empStatus" : "LEAVE"                // 재직 여부
+                    }
 
 }
 ```
