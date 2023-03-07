@@ -55,24 +55,25 @@
                     "deptNo" : "101",                     // 부서(팀)번호
                     "deptName" : "101",                   //부서(팀)명
                     "name" : "chlwlgml",                  //이름
-                    "position" : "EMPLOYEE"              // 직책 
+                    "position" : "EMPLOYEE"               // 직책 
                     "addr" : "seoul",                     // 주소
                     "phone" : "01098212345"               // 핸드폰 번호
-                    "hireDate" : "2022-03-04"            // 입사일
-                    "empStatus" : "EMPLOYMENT"           // 재직 여부
-                    "total" : "20"                       //총 페이지수
+                    "hireDate" : "2022-03-04"             // 입사일
+                    "empStatus" : "EMPLOYMENT"            // 재직 여부
+                    "total" : "20"                        //총 페이지수
 
 	           },
 	           {
-		    "email" : "ewjrkwe201@naver.com",    //아이디
+		    "email" : "ewjrkwe201@naver.com",     //아이디
                     "deptNo" : "105",                     // 부서(팀)번호
                     "deptName" : "110",                   //부서(팀)명
-                    "name" : "jin",                  //이름
-                    "position" : "EMPLOYEE"              // 직책 
+                    "name" : "jin",                       //이름
+                    "position" : "EMPLOYEE"               // 직책 
                     "addr" : "seoul",                     // 주소
                     "phone" : "01032342341"               // 핸드폰 번호
-                    "hireDate" : "2020-07-18"            // 입사일
-                    "empStatus" : "EMPLOYMENT"           // 재직 여부
+                    "hireDate" : "2020-07-18"             // 입사일
+                    "empStatus" : "EMPLOYMENT"            // 재직 여부
+                    "total" : "20"                        //총 페이지수
 	           }
 	         ]
 }
