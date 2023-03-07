@@ -49,15 +49,22 @@
                        "createdAt"  : "2023-03-19"       // 작성일
                        "modifiedAt" : "2023-03-19"       // 수정일
 		       "approvals" : [
-		       	       	      {"level " : "2"           // 결제 단계
+		       	       	      {
+                      	       	       "level " : "2"           // 결제 단계
                       	       	       "EmpNo" : "10"           //  사원 번호
                      	       	       "name" : "최지희"        // 사원명 
                       	       	       "deptName" : "개발1팀",  // 부서명
-                      	       	       "position" : "CHIEF"      // 직책 }
+                      	       	       "position" : "CHIEF"      // 직책 
+                                                                           },
 
-            
-    	       	       	       	       { "approvalId" : 2, "level" : 2 , , … } 
-	       	       	       	       ]
+		      	       	      {
+                      	       	       "level " : "1"           // 결제 단계
+                      	       	       "docEmpNo" : "15"        // 사원 번호
+                     	       	       "name" : "조재윤"        // 사원명 
+                     	       	       "deptName" : "개발1팀",  // 부서명 
+                   	       	       "position" : "DIRECTOR"     // 직책
+	       	       	       	       	       	       	       	          }
+                                       ]	       	       
 	           }
 }
 ```
