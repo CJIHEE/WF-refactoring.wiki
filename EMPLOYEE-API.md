@@ -9,13 +9,13 @@
 ```sh
   {
 
-    "emial" : "chlwlgml121@naver.com",   // 아이디
+    "email" : "chlwlgml121@naver.com",   // 아이디
     "password" : "1234" ,                // 비밀번호
     "deptNo" : "101",                    // 부서(팀)번호
     "name" : "chlwlgml",                 // 이름
-    "gender" : "MALE",                   // 성별
+    "gender" : "MALE",                   // 성별 (enums : MALE,FEMALE
     "addr" : "seoul",                    // 주소
-    "position" : "사원"                  // 직책
+    "position" : "EMPLOYEE"                  // 직책
     "phone" : "01098212345"              // 핸드폰 번호
     "hiredate" : "2022-03-04"            // 입사일
     "emp_status" : "1"                   // 재직 여부
@@ -28,13 +28,7 @@
 ```sh
 {
 	"code": 200,
-	"message": "ok",
-	"result": {
-		    "emial" : "chlwlgml121@naver.com",   //아이디
-                    "dept_name" : "101",                 //부서(팀)명
-                    "name" : "chlwlgml",                 //이름
-                    "position" : "사원"                  //직책
-	           }
+	"message": "ok"
 }
 ```
 
