@@ -40,7 +40,7 @@
 ### 🙍employee 전체 조회 :  `GET/employees`
 
 ### _**request**_
-param : currentPageNo, pageSize, sortBy
+**param : currentPageNo, pageSize, sortBy**
 
 ### response
 
@@ -87,7 +87,7 @@ param : currentPageNo, pageSize, sortBy
 //일부 메일이 같은 경우 리스트로
 
 ### _**request**_
-param : currentPageNo, pageSize, sortBy
+**param : currentPageNo, pageSize, sortBy**
 
 ### response
 
