@@ -48,6 +48,10 @@
                        "expiredAt"  : "2023-04-03"       // 기한 마감 날짜
                        "createdAt"  : "2023-03-19"       // 작성일
                        "modifiedAt" : "2023-03-19"       // 수정일
+		       "approvals" : [
+		       	       	       { "approvalId" : 1, "level" : 1 , , … },
+    	       	       	       	       { "approvalId" : 2, "level" : 2 , , … } 
+	       	       	       	       ]
 	           }
 }
 ```
