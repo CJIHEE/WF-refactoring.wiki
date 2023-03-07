@@ -49,7 +49,8 @@
                        "createdAt"  : "2023-03-19"       // 작성일
                        "modifiedAt" : "2023-03-19"       // 수정일
 		       "approvals" : [
-		       	       	       { "approvalId" : 1, "level" : 1 , , … },
+		       	       	       { "approvalId" : 1, 
+		       	       	          "level" : 1 , , … },
     	       	       	       	       { "approvalId" : 2, "level" : 2 , , … } 
 	       	       	       	       ]
 	           }
