@@ -9,7 +9,7 @@
 ```sh
   {
  
-    "docEmpNO"   : "1"                     // 작성자 사원 번호
+    "docEmpNo"   : "1"                     // 작성자 사원 번호
     "subject"    : "결재"                  // 기안 제목
     "contents"   : "결재 올립니다",        // 기안 내용
     "expiredAt"  : "2023-04-03"            // 기한 마감 날짜
@@ -41,7 +41,7 @@
 	"message": "ok",
 	"result": {
                        "docNo"      : "3"                 // 문서 번호
-                       "docEmpNO"   : "1"                 // 작성자 사원 번호
+                       "docEmpNo"   : "1"                 // 작성자 사원 번호
                        "name"       : "최지희"            // 작성자 이름
                        "subject"    : "결재"              // 기안 제목
                        "contents"   : "결재 올립니다",    // 기안 내용
