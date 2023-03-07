@@ -48,6 +48,7 @@
                        "expiredAt"  : "2023-04-03"       // 기한 마감 날짜
                        "createdAt"  : "2023-03-19"       // 작성일
                        "modifiedAt" : "2023-03-19"       // 수정일
+                       "complete"   : "WAITNG"           // 완료 여부 ( enums : COMPLETE,WAITING )
 		       "approvals" : [
 		       	       	      {
                       	       	       "level " : "2"           // 결제 단계
