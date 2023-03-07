@@ -1,6 +1,6 @@
 ## APPROVAL
 
-### 🙍document 작성전 결재라인 조회 : `GET/approvals/:{empNO}`
+### 🙍document 작성전 결재라인 조회 : `GET/approvals/:{empNo}`
 
 ### response
 
@@ -36,7 +36,7 @@
 ***
 
 
-### 🙍approval 변경 : `PUT/approvals/:{appNO}`
+### 🙍approval 변경 : `PUT/approvals/:{appNo}`
 
 ### _**request**_
 
