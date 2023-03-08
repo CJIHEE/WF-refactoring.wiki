@@ -49,7 +49,9 @@
 {
 	"code": 200,
 	"message": "ok",
-	"result":[
+	"result":[ {
+ 	             "total" : "20"                        //총 페이지수
+ 	           },
  	           {
 		    "email" : "chlwlgml121@naver.com",    //아이디
                     "deptNo" : "101",                     // 부서(팀)번호
@@ -60,8 +62,6 @@
                     "phone" : "01098212345"               // 핸드폰 번호
                     "hireDate" : "2022-03-04"             // 입사일
                     "empStatus" : "EMPLOYMENT"            // 재직 여부
-                    "total" : "20"                        //총 페이지수
-
 	           },
 	           {
 		    "email" : "ewjrkwe201@naver.com",     //아이디
@@ -73,7 +73,6 @@
                     "phone" : "01032342341"               // 핸드폰 번호
                     "hireDate" : "2020-07-18"             // 입사일
                     "empStatus" : "EMPLOYMENT"            // 재직 여부
-                    "total" : "20"                        //총 페이지수
 	           }
 	         ]
 }
@@ -141,14 +140,7 @@
 ```sh
 {
 	"code": 200,
-	"message": "ok",
-    	"result":  { "deptNo" : "101",                    // 부서(팀)번호
-                     "addr" : "seoul",                    // 주소
-                     "position" : "DIRECTOR"              // 직책
-                     "phone" : "01098212345"              // 핸드폰 번호
-                     "retirementDate" : "2023-05-03       // 퇴직일
-                     "empStatus" : "LEAVE"                // 재직 여부
-                    }
+	"message": "ok"
 
 }
 ```
