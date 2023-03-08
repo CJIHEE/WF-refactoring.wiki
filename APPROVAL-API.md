@@ -1,6 +1,6 @@
 ## APPROVAL
 
-### 🙍document 작성전 결재라인 조회 : `GET/approvals/:{appNo}`
+### 🙍document 작성전 결재라인 조회 : `GET/approvals
 
 ### response
 
