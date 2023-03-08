@@ -40,7 +40,7 @@
 ### 🙍employee 전체 조회 :  `GET/employees`
 
 ### _**request**_
-**param : currentPageNo, pageSize, sortBy, email**
+**param : currentPageNo, pageSize, sortBy, searchWord**
 
 ### response
 
@@ -106,43 +106,6 @@
 	           }
 	         ]
 }
-
-```
-
-<br>
-<br>
-
-***
-### 🙍employee 이름으로 조회 :  `GET/employees/{:email}`   
-//일부 메일이 같은 경우 리스트로
-
-### _**request**_
-**param : currentPageNo, pageSize, sortBy**
-
-### response
-
-```sh
-
-{
-	"code": 200,
-	"message": "ok",
-	"result": [
-		    {
-		    "email" : "chlwlgml121@naver.com",    //아이디
-                    "deptNo" : "101",                     // 부서(팀)번호
-                    "deptName" : "101",                   //부서(팀)명
-                    "name" : "chlwlgml",                  //이름
-                    "position" : "EMPLOYEE"               // 직책 
-                    "addr" : "seoul",                     // 주소
-                    "phone" : "01098212345"               // 핸드폰 번호
-                    "hireDate" : "2022-03-04"            // 입사일
-                    "empStatus" : "EMPLOYMENT"           // 재직 여부
-                    "total" : "1"                        //총 페이지수
-	           }
-                   ]
-}
-
-
 
 ```
 
