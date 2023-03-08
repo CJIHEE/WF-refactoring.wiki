@@ -69,5 +69,18 @@
 	           }
 }
 ```
+<br>
+<br>
 
+***
 
+### 🙍document 삭제 : `DELETE/documents/:{docNo}`
+
+### response
+
+```sh
+{
+	"code": 200,
+	"message": "ok"
+}
+```
