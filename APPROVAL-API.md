@@ -1,6 +1,8 @@
 ## APPROVAL
 
-### 🙍document 작성전 결재라인 조회 : `GET/approvals
+### 🙍document 작성전 결재라인 조회 : `GET/approvals`
+### _**request**_
+**param : empNo**
 
 ### response
 
