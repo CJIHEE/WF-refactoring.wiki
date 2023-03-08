@@ -16,7 +16,7 @@
     "position" : "EMPLOYEE"              // 직책  ( enums : EMPLOYEE,CHIEF,DIRECTOR,PRESIDENT )
     "phone" : "01098212345"              // 핸드폰 번호
     "hireDate" : "2022-03-04"            // 입사일
-    "empStatus" : "INCUMBENT"           // 재직 여부 (enums :   INCUMBENT,LEAVE,RETIREMENT  )
+    "empStatus" : "INCUMBENT"            // 재직 여부 (enums :   INCUMBENT,LEAVE,RETIREMENT  )
 
 
    }
@@ -61,7 +61,7 @@
                     "addr" : "seoul",                     // 주소
                     "phone" : "01098212345"               // 핸드폰 번호
                     "hireDate" : "2022-03-04"             // 입사일
-                    "empStatus" : "INCUMBENT"            // 재직 여부
+                    "empStatus" : "INCUMBENT"             // 재직 여부
 	           },
 	           {
 		    "email" : "ewjrkwe201@naver.com",     //아이디
@@ -72,7 +72,7 @@
                     "addr" : "seoul",                     // 주소
                     "phone" : "01032342341"               // 핸드폰 번호
                     "hireDate" : "2020-07-18"             // 입사일
-                    "empStatus" : "LEAVE"            // 재직 여부
+                    "empStatus" : "LEAVE"                 // 재직 여부
 	           }
 	         ]
 }
