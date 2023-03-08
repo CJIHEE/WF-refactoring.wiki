@@ -16,7 +16,7 @@
     "position" : "EMPLOYEE"              // 직책  ( enums : EMPLOYEE,CHIEF,DIRECTOR,PRESIDENT )
     "phone" : "01098212345"              // 핸드폰 번호
     "hireDate" : "2022-03-04"            // 입사일
-    "empStatus" : "EMPLOYMENT"           // 재직 여부 (enums :   EMPLOYMENT,LEAVE,RETIREMENT  )
+    "empStatus" : "INCUMBENT"           // 재직 여부 (enums :   INCUMBENT,LEAVE,RETIREMENT  )
 
 
    }
@@ -61,7 +61,7 @@
                     "addr" : "seoul",                     // 주소
                     "phone" : "01098212345"               // 핸드폰 번호
                     "hireDate" : "2022-03-04"             // 입사일
-                    "empStatus" : "EMPLOYMENT"            // 재직 여부
+                    "empStatus" : "INCUMBENT"            // 재직 여부
 	           },
 	           {
 		    "email" : "ewjrkwe201@naver.com",     //아이디
@@ -72,7 +72,7 @@
                     "addr" : "seoul",                     // 주소
                     "phone" : "01032342341"               // 핸드폰 번호
                     "hireDate" : "2020-07-18"             // 입사일
-                    "empStatus" : "EMPLOYMENT"            // 재직 여부
+                    "empStatus" : "LEAVE"            // 재직 여부
 	           }
 	         ]
 }
@@ -94,15 +94,16 @@
 	"message": "ok",
 	"result":[ 
  	           {
-		    "email" : "chlwlgml121@naver.com",    //아이디
+		    "email" : "chlwlgml121@naver.com",    // 아이디
                     "deptNo" : "101",                     // 부서(팀)번호
-                    "deptName" : "101",                   //부서(팀)명
-                    "name" : "chlwlgml",                  //이름
+                    "deptName" : "101",                   // 부서(팀)명
+                    "name" : "chlwlgml",                  // 이름
                     "position" : "EMPLOYEE"               // 직책 
                     "addr" : "seoul",                     // 주소
                     "phone" : "01098212345"               // 핸드폰 번호
                     "hireDate" : "2022-03-04"             // 입사일
-                    "empStatus" : "EMPLOYMENT"            // 재직 여부
+                    "retirementDate" : "2023-03-08"       // 퇴직일
+                    "empStatus" : "RETIREMENT"            // 재직 여부
 	           }
 	         ]
 }
