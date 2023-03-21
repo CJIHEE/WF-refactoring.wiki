@@ -40,7 +40,7 @@
 ### 🙍employee 전체 조회 :  `GET/employees`
 
 ### _**request**_
-**param : currentPageNo, pageSize, sortBy, searchWord**
+**param : currentPageNo, pageSize, sortBy, email**
 
 ### response
 
